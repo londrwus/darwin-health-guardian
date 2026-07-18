@@ -1,0 +1,7 @@
+.env
+data/real/
+models/*.tmp
+__pycache__/
+*.pyc
+.venv/
+SECRETS.env

@@ -1,0 +1,132 @@
+{
+  "user_id": 6,
+  "as_of": "2026-07-17",
+  "cards": [
+    {
+      "area": "illness",
+      "title": "Coming down with something",
+      "locked": false,
+      "risk_level": "red",
+      "trend": "worsening",
+      "headline": "Night-time breathing up 1.9/min vs your normal.",
+      "action": "Rest, drink fluids, and keep an eye on how you feel. If it worsens, contact NHS 111.",
+      "citation": {
+        "short": "Miller et al., PLOS ONE 2020",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0243693",
+        "finding": "A wearable spotted a rising night-time breathing rate before people felt any COVID symptoms."
+      },
+      "evidence": [
+        "Night-time breathing up 1.9/min vs your normal",
+        "Resting heart rate up 6 bpm",
+        "Heart-rate variability unusually low"
+      ],
+      "technical_detail": "Resp 16.1/min (baseline 14.2, +1.9); RHR delta 6bpm; HRV z -1.7.",
+      "source_rule": "R1",
+      "model_score": 1.0
+    },
+    {
+      "area": "cardio",
+      "title": "Heart trend",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your resting heart rate is holding steady.",
+      "action": "Keep up your regular movement.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "cycle",
+      "title": "Cycle & temperature",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your cycle and temperature pattern look regular.",
+      "action": "Nothing to do \u2014 we'll keep watching.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "engagement",
+      "title": "Staying connected",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "You're keeping your data up to date \u2014 nice.",
+      "action": "Keep syncing your device.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null
+    },
+    {
+      "area": "fall_risk",
+      "title": "Steadiness & falls",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your steadiness looks good.",
+      "action": "Keep up strength and balance activity.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null
+    },
+    {
+      "area": "mobility",
+      "title": "Walking & strength",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your walking pace and strength look steady.",
+      "action": "Keep walking most days.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "recovery",
+      "title": "Recovery & energy",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "You're recovering well \u2014 good energy balance.",
+      "action": "Keep balancing training and rest.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "sleep",
+      "title": "Sleep rhythm",
+      "locked": false,
+      "risk_level": "amber",
+      "trend": "worsening",
+      "headline": "Our model sees an early adverse trend in your recent data.",
+      "action": "Keep your bedtime consistent.",
+      "citation": null,
+      "evidence": [
+        "Our model sees an early adverse trend in your recent data."
+      ],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.631
+    }
+  ],
+  "timing": {
+    "fetch_ms": 8.8,
+    "rules_ms": 0.1,
+    "model_ms": 12.3,
+    "total_ms": 21.2
+  }
+}

@@ -1,0 +1,2114 @@
+{
+  "metric": "resting_hr",
+  "days": 365,
+  "points": [
+    {
+      "date": "2025-09-21",
+      "value": 63.2,
+      "baseline": null,
+      "baseline_low": null,
+      "baseline_high": null
+    },
+    {
+      "date": "2025-09-22",
+      "value": 57.8,
+      "baseline": null,
+      "baseline_low": null,
+      "baseline_high": null
+    },
+    {
+      "date": "2025-09-23",
+      "value": 59.0,
+      "baseline": null,
+      "baseline_low": null,
+      "baseline_high": null
+    },
+    {
+      "date": "2025-09-24",
+      "value": 58.8,
+      "baseline": null,
+      "baseline_low": null,
+      "baseline_high": null
+    },
+    {
+      "date": "2025-09-25",
+      "value": 58.9,
+      "baseline": null,
+      "baseline_low": null,
+      "baseline_high": null
+    },
+    {
+      "date": "2025-09-26",
+      "value": 56.4,
+      "baseline": null,
+      "baseline_low": null,
+      "baseline_high": null
+    },
+    {
+      "date": "2025-09-27",
+      "value": 59.6,
+      "baseline": 59.1,
+      "baseline_low": 57.011,
+      "baseline_high": 61.189
+    },
+    {
+      "date": "2025-09-28",
+      "value": 56.0,
+      "baseline": 58.7125,
+      "baseline_low": 56.49,
+      "baseline_high": 60.935
+    },
+    {
+      "date": "2025-09-29",
+      "value": 58.6,
+      "baseline": 58.7,
+      "baseline_low": 56.62,
+      "baseline_high": 60.78
+    },
+    {
+      "date": "2025-09-30",
+      "value": 53.0,
+      "baseline": 58.13,
+      "baseline_low": 55.467,
+      "baseline_high": 60.793
+    },
+    {
+      "date": "2025-10-01",
+      "value": 58.7,
+      "baseline": 58.1818,
+      "baseline_low": 55.649,
+      "baseline_high": 60.714
+    },
+    {
+      "date": "2025-10-02",
+      "value": 60.1,
+      "baseline": 58.3417,
+      "baseline_low": 55.864,
+      "baseline_high": 60.819
+    },
+    {
+      "date": "2025-10-03",
+      "value": 53.6,
+      "baseline": 57.9769,
+      "baseline_low": 55.265,
+      "baseline_high": 60.689
+    },
+    {
+      "date": "2025-10-04",
+      "value": 57.4,
+      "baseline": 57.9357,
+      "baseline_low": 55.325,
+      "baseline_high": 60.546
+    },
+    {
+      "date": "2025-10-05",
+      "value": 55.0,
+      "baseline": 57.74,
+      "baseline_low": 55.113,
+      "baseline_high": 60.367
+    },
+    {
+      "date": "2025-10-06",
+      "value": 56.9,
+      "baseline": 57.6875,
+      "baseline_low": 55.141,
+      "baseline_high": 60.234
+    },
+    {
+      "date": "2025-10-07",
+      "value": 63.5,
+      "baseline": 58.0294,
+      "baseline_low": 55.189,
+      "baseline_high": 60.87
+    },
+    {
+      "date": "2025-10-08",
+      "value": 54.9,
+      "baseline": 57.8556,
+      "baseline_low": 55.003,
+      "baseline_high": 60.708
+    },
+    {
+      "date": "2025-10-09",
+      "value": 61.1,
+      "baseline": 58.0263,
+      "baseline_low": 55.156,
+      "baseline_high": 60.897
+    },
+    {
+      "date": "2025-10-10",
+      "value": 55.0,
+      "baseline": 57.875,
+      "baseline_low": 55.001,
+      "baseline_high": 60.749
+    },
+    {
+      "date": "2025-10-11",
+      "value": 58.6,
+      "baseline": 57.9095,
+      "baseline_low": 55.103,
+      "baseline_high": 60.716
+    },
+    {
+      "date": "2025-10-12",
+      "value": null,
+      "baseline": 57.9095,
+      "baseline_low": 55.103,
+      "baseline_high": 60.716
+    },
+    {
+      "date": "2025-10-13",
+      "value": 56.3,
+      "baseline": 57.8364,
+      "baseline_low": 55.076,
+      "baseline_high": 60.596
+    },
+    {
+      "date": "2025-10-14",
+      "value": 58.5,
+      "baseline": 57.8652,
+      "baseline_low": 55.165,
+      "baseline_high": 60.565
+    },
+    {
+      "date": "2025-10-15",
+      "value": 56.8,
+      "baseline": 57.8208,
+      "baseline_low": 55.171,
+      "baseline_high": 60.471
+    },
+    {
+      "date": "2025-10-16",
+      "value": 57.0,
+      "baseline": 57.788,
+      "baseline_low": 55.189,
+      "baseline_high": 60.387
+    },
+    {
+      "date": "2025-10-17",
+      "value": 55.6,
+      "baseline": 57.7038,
+      "baseline_low": 55.121,
+      "baseline_high": 60.286
+    },
+    {
+      "date": "2025-10-18",
+      "value": 62.2,
+      "baseline": 57.8704,
+      "baseline_low": 55.194,
+      "baseline_high": 60.546
+    },
+    {
+      "date": "2025-10-19",
+      "value": 55.0,
+      "baseline": 57.5667,
+      "baseline_low": 55.059,
+      "baseline_high": 60.075
+    },
+    {
+      "date": "2025-10-20",
+      "value": 56.0,
+      "baseline": 57.5,
+      "baseline_low": 54.975,
+      "baseline_high": 60.025
+    },
+    {
+      "date": "2025-10-21",
+      "value": 61.1,
+      "baseline": 57.5778,
+      "baseline_low": 54.973,
+      "baseline_high": 60.182
+    },
+    {
+      "date": "2025-10-22",
+      "value": 52.5,
+      "baseline": 57.3444,
+      "baseline_low": 54.577,
+      "baseline_high": 60.112
+    },
+    {
+      "date": "2025-10-23",
+      "value": 57.1,
+      "baseline": 57.2778,
+      "baseline_low": 54.527,
+      "baseline_high": 60.028
+    },
+    {
+      "date": "2025-10-24",
+      "value": 63.9,
+      "baseline": 57.5556,
+      "baseline_low": 54.532,
+      "baseline_high": 60.579
+    },
+    {
+      "date": "2025-10-25",
+      "value": 56.0,
+      "baseline": 57.4222,
+      "baseline_low": 54.413,
+      "baseline_high": 60.432
+    },
+    {
+      "date": "2025-10-26",
+      "value": 59.3,
+      "baseline": 57.5444,
+      "baseline_low": 54.528,
+      "baseline_high": 60.561
+    },
+    {
+      "date": "2025-10-27",
+      "value": 53.7,
+      "baseline": 57.363,
+      "baseline_low": 54.266,
+      "baseline_high": 60.46
+    },
+    {
+      "date": "2025-10-28",
+      "value": 55.1,
+      "baseline": 57.4407,
+      "baseline_low": 54.433,
+      "baseline_high": 60.449
+    },
+    {
+      "date": "2025-10-29",
+      "value": 53.2,
+      "baseline": 57.237,
+      "baseline_low": 54.133,
+      "baseline_high": 60.341
+    },
+    {
+      "date": "2025-10-30",
+      "value": 54.2,
+      "baseline": 57.0185,
+      "baseline_low": 53.916,
+      "baseline_high": 60.121
+    },
+    {
+      "date": "2025-10-31",
+      "value": null,
+      "baseline": 57.15,
+      "baseline_low": 54.064,
+      "baseline_high": 60.236
+    },
+    {
+      "date": "2025-11-01",
+      "value": 53.9,
+      "baseline": 57.0154,
+      "baseline_low": 53.865,
+      "baseline_high": 60.166
+    },
+    {
+      "date": "2025-11-02",
+      "value": 61.7,
+      "baseline": 57.2731,
+      "baseline_low": 54.021,
+      "baseline_high": 60.525
+    },
+    {
+      "date": "2025-11-03",
+      "value": 58.8,
+      "baseline": 57.3462,
+      "baseline_low": 54.082,
+      "baseline_high": 60.611
+    },
+    {
+      "date": "2025-11-04",
+      "value": 57.7,
+      "baseline": 57.1231,
+      "baseline_low": 54.108,
+      "baseline_high": 60.139
+    },
+    {
+      "date": "2025-11-05",
+      "value": 56.6,
+      "baseline": 57.1885,
+      "baseline_low": 54.205,
+      "baseline_high": 60.172
+    },
+    {
+      "date": "2025-11-06",
+      "value": null,
+      "baseline": 57.032,
+      "baseline_low": 54.098,
+      "baseline_high": 59.966
+    },
+    {
+      "date": "2025-11-07",
+      "value": 58.5,
+      "baseline": 57.172,
+      "baseline_low": 54.255,
+      "baseline_high": 60.089
+    },
+    {
+      "date": "2025-11-08",
+      "value": 54.7,
+      "baseline": 57.016,
+      "baseline_low": 54.075,
+      "baseline_high": 59.957
+    },
+    {
+      "date": "2025-11-09",
+      "value": 60.1,
+      "baseline": 57.1346,
+      "baseline_low": 54.19,
+      "baseline_high": 60.079
+    },
+    {
+      "date": "2025-11-10",
+      "value": 61.3,
+      "baseline": 57.3269,
+      "baseline_low": 54.277,
+      "baseline_high": 60.376
+    },
+    {
+      "date": "2025-11-11",
+      "value": 56.6,
+      "baseline": 57.2538,
+      "baseline_low": 54.211,
+      "baseline_high": 60.297
+    },
+    {
+      "date": "2025-11-12",
+      "value": 57.6,
+      "baseline": 57.2846,
+      "baseline_low": 54.242,
+      "baseline_high": 60.327
+    },
+    {
+      "date": "2025-11-13",
+      "value": 52.0,
+      "baseline": 57.0923,
+      "baseline_low": 53.878,
+      "baseline_high": 60.306
+    },
+    {
+      "date": "2025-11-14",
+      "value": 60.1,
+      "baseline": 57.2654,
+      "baseline_low": 54.014,
+      "baseline_high": 60.517
+    },
+    {
+      "date": "2025-11-15",
+      "value": 54.9,
+      "baseline": 56.9846,
+      "baseline_low": 53.864,
+      "baseline_high": 60.106
+    },
+    {
+      "date": "2025-11-16",
+      "value": 55.8,
+      "baseline": 57.0154,
+      "baseline_low": 53.911,
+      "baseline_high": 60.12
+    },
+    {
+      "date": "2025-11-17",
+      "value": 61.5,
+      "baseline": 57.2269,
+      "baseline_low": 54.009,
+      "baseline_high": 60.445
+    },
+    {
+      "date": "2025-11-18",
+      "value": 60.7,
+      "baseline": 57.2115,
+      "baseline_low": 54.012,
+      "baseline_high": 60.411
+    },
+    {
+      "date": "2025-11-19",
+      "value": 59.4,
+      "baseline": 57.4769,
+      "baseline_low": 54.4,
+      "baseline_high": 60.554
+    },
+    {
+      "date": "2025-11-20",
+      "value": 56.7,
+      "baseline": 57.4615,
+      "baseline_low": 54.382,
+      "baseline_high": 60.541
+    },
+    {
+      "date": "2025-11-21",
+      "value": 61.5,
+      "baseline": 57.3692,
+      "baseline_low": 54.459,
+      "baseline_high": 60.28
+    },
+    {
+      "date": "2025-11-22",
+      "value": 56.6,
+      "baseline": 57.3923,
+      "baseline_low": 54.491,
+      "baseline_high": 60.294
+    },
+    {
+      "date": "2025-11-23",
+      "value": 60.4,
+      "baseline": 57.4346,
+      "baseline_low": 54.496,
+      "baseline_high": 60.373
+    },
+    {
+      "date": "2025-11-24",
+      "value": 58.2,
+      "baseline": 57.6077,
+      "baseline_low": 54.767,
+      "baseline_high": 60.448
+    },
+    {
+      "date": "2025-11-25",
+      "value": 60.1,
+      "baseline": 57.8,
+      "baseline_low": 54.967,
+      "baseline_high": 60.633
+    },
+    {
+      "date": "2025-11-26",
+      "value": 59.0,
+      "baseline": 58.0231,
+      "baseline_low": 55.343,
+      "baseline_high": 60.704
+    },
+    {
+      "date": "2025-11-27",
+      "value": 58.7,
+      "baseline": 58.1962,
+      "baseline_low": 55.629,
+      "baseline_high": 60.763
+    },
+    {
+      "date": "2025-11-28",
+      "value": 58.8,
+      "baseline": 58.2185,
+      "baseline_low": 55.699,
+      "baseline_high": 60.738
+    },
+    {
+      "date": "2025-11-29",
+      "value": 58.8,
+      "baseline": 58.4,
+      "baseline_low": 56.032,
+      "baseline_high": 60.768
+    },
+    {
+      "date": "2025-11-30",
+      "value": 61.8,
+      "baseline": 58.4037,
+      "baseline_low": 56.03,
+      "baseline_high": 60.778
+    },
+    {
+      "date": "2025-12-01",
+      "value": 59.5,
+      "baseline": 58.4296,
+      "baseline_low": 56.047,
+      "baseline_high": 60.812
+    },
+    {
+      "date": "2025-12-02",
+      "value": 59.5,
+      "baseline": 58.4963,
+      "baseline_low": 56.11,
+      "baseline_high": 60.883
+    },
+    {
+      "date": "2025-12-03",
+      "value": 60.9,
+      "baseline": 58.6556,
+      "baseline_low": 56.257,
+      "baseline_high": 61.054
+    },
+    {
+      "date": "2025-12-04",
+      "value": 60.8,
+      "baseline": 58.7321,
+      "baseline_low": 56.344,
+      "baseline_high": 61.12
+    },
+    {
+      "date": "2025-12-05",
+      "value": 62.9,
+      "baseline": 58.8893,
+      "baseline_low": 56.376,
+      "baseline_high": 61.403
+    },
+    {
+      "date": "2025-12-06",
+      "value": 58.9,
+      "baseline": 59.0393,
+      "baseline_low": 56.663,
+      "baseline_high": 61.415
+    },
+    {
+      "date": "2025-12-07",
+      "value": 62.6,
+      "baseline": 59.1286,
+      "baseline_low": 56.666,
+      "baseline_high": 61.591
+    },
+    {
+      "date": "2025-12-08",
+      "value": 60.1,
+      "baseline": 59.0857,
+      "baseline_low": 56.652,
+      "baseline_high": 61.52
+    },
+    {
+      "date": "2025-12-09",
+      "value": null,
+      "baseline": 59.1778,
+      "baseline_low": 56.748,
+      "baseline_high": 61.608
+    },
+    {
+      "date": "2025-12-10",
+      "value": 58.1,
+      "baseline": 59.1963,
+      "baseline_low": 56.777,
+      "baseline_high": 61.616
+    },
+    {
+      "date": "2025-12-11",
+      "value": 59.4,
+      "baseline": 59.4704,
+      "baseline_low": 57.525,
+      "baseline_high": 61.416
+    },
+    {
+      "date": "2025-12-12",
+      "value": 65.6,
+      "baseline": 59.6741,
+      "baseline_low": 57.4,
+      "baseline_high": 61.948
+    },
+    {
+      "date": "2025-12-13",
+      "value": 61.6,
+      "baseline": 59.9222,
+      "baseline_low": 57.831,
+      "baseline_high": 62.014
+    },
+    {
+      "date": "2025-12-14",
+      "value": 54.8,
+      "baseline": 59.8852,
+      "baseline_low": 57.711,
+      "baseline_high": 62.06
+    },
+    {
+      "date": "2025-12-15",
+      "value": 59.1,
+      "baseline": 59.7963,
+      "baseline_low": 57.641,
+      "baseline_high": 61.951
+    },
+    {
+      "date": "2025-12-16",
+      "value": 56.8,
+      "baseline": 59.6519,
+      "baseline_low": 57.43,
+      "baseline_high": 61.873
+    },
+    {
+      "date": "2025-12-17",
+      "value": 59.6,
+      "baseline": 59.6593,
+      "baseline_low": 57.438,
+      "baseline_high": 61.88
+    },
+    {
+      "date": "2025-12-18",
+      "value": 53.9,
+      "baseline": 59.5556,
+      "baseline_low": 57.135,
+      "baseline_high": 61.977
+    },
+    {
+      "date": "2025-12-19",
+      "value": 57.7,
+      "baseline": 59.4148,
+      "baseline_low": 57.001,
+      "baseline_high": 61.829
+    },
+    {
+      "date": "2025-12-20",
+      "value": 58.3,
+      "baseline": 59.4778,
+      "baseline_low": 57.119,
+      "baseline_high": 61.837
+    },
+    {
+      "date": "2025-12-21",
+      "value": 58.6,
+      "baseline": 59.4111,
+      "baseline_low": 57.053,
+      "baseline_high": 61.769
+    },
+    {
+      "date": "2025-12-22",
+      "value": 59.7,
+      "baseline": 59.4667,
+      "baseline_low": 57.121,
+      "baseline_high": 61.812
+    },
+    {
+      "date": "2025-12-23",
+      "value": null,
+      "baseline": 59.4423,
+      "baseline_low": 57.054,
+      "baseline_high": 61.831
+    },
+    {
+      "date": "2025-12-24",
+      "value": 58.8,
+      "baseline": 59.4346,
+      "baseline_low": 57.044,
+      "baseline_high": 61.825
+    },
+    {
+      "date": "2025-12-25",
+      "value": 63.4,
+      "baseline": 59.6154,
+      "baseline_low": 57.108,
+      "baseline_high": 62.123
+    },
+    {
+      "date": "2025-12-26",
+      "value": 56.8,
+      "baseline": 59.5385,
+      "baseline_low": 56.975,
+      "baseline_high": 62.102
+    },
+    {
+      "date": "2025-12-27",
+      "value": 57.6,
+      "baseline": 59.4923,
+      "baseline_low": 56.904,
+      "baseline_high": 62.08
+    },
+    {
+      "date": "2025-12-28",
+      "value": 58.2,
+      "baseline": 59.3538,
+      "baseline_low": 56.798,
+      "baseline_high": 61.91
+    },
+    {
+      "date": "2025-12-29",
+      "value": 54.7,
+      "baseline": 59.1692,
+      "baseline_low": 56.456,
+      "baseline_high": 61.882
+    },
+    {
+      "date": "2025-12-30",
+      "value": 58.7,
+      "baseline": 59.1385,
+      "baseline_low": 56.425,
+      "baseline_high": 61.852
+    },
+    {
+      "date": "2025-12-31",
+      "value": 62.0,
+      "baseline": 59.1808,
+      "baseline_low": 56.43,
+      "baseline_high": 61.932
+    },
+    {
+      "date": "2026-01-01",
+      "value": 62.6,
+      "baseline": 59.25,
+      "baseline_low": 56.435,
+      "baseline_high": 62.065
+    },
+    {
+      "date": "2026-01-02",
+      "value": 59.0,
+      "baseline": 59.1,
+      "baseline_low": 56.385,
+      "baseline_high": 61.815
+    },
+    {
+      "date": "2026-01-03",
+      "value": 59.9,
+      "baseline": 59.1385,
+      "baseline_low": 56.419,
+      "baseline_high": 61.858
+    },
+    {
+      "date": "2026-01-04",
+      "value": 58.1,
+      "baseline": 58.9654,
+      "baseline_low": 56.334,
+      "baseline_high": 61.597
+    },
+    {
+      "date": "2026-01-05",
+      "value": 53.5,
+      "baseline": 58.7115,
+      "baseline_low": 55.883,
+      "baseline_high": 61.54
+    },
+    {
+      "date": "2026-01-06",
+      "value": 62.1,
+      "baseline": 58.837,
+      "baseline_low": 55.987,
+      "baseline_high": 61.687
+    },
+    {
+      "date": "2026-01-07",
+      "value": 57.2,
+      "baseline": 58.8037,
+      "baseline_low": 55.94,
+      "baseline_high": 61.667
+    },
+    {
+      "date": "2026-01-08",
+      "value": 55.5,
+      "baseline": 58.6593,
+      "baseline_low": 55.729,
+      "baseline_high": 61.589
+    },
+    {
+      "date": "2026-01-09",
+      "value": 59.1,
+      "baseline": 58.4185,
+      "baseline_low": 55.834,
+      "baseline_high": 61.003
+    },
+    {
+      "date": "2026-01-10",
+      "value": 60.9,
+      "baseline": 58.3926,
+      "baseline_low": 55.838,
+      "baseline_high": 60.947
+    },
+    {
+      "date": "2026-01-11",
+      "value": 58.7,
+      "baseline": 58.537,
+      "baseline_low": 56.085,
+      "baseline_high": 60.989
+    },
+    {
+      "date": "2026-01-12",
+      "value": 57.3,
+      "baseline": 58.4704,
+      "baseline_low": 56.01,
+      "baseline_high": 60.931
+    },
+    {
+      "date": "2026-01-13",
+      "value": 60.9,
+      "baseline": 58.6222,
+      "baseline_low": 56.142,
+      "baseline_high": 61.102
+    },
+    {
+      "date": "2026-01-14",
+      "value": 56.5,
+      "baseline": 58.5074,
+      "baseline_low": 56.003,
+      "baseline_high": 61.012
+    },
+    {
+      "date": "2026-01-15",
+      "value": 61.2,
+      "baseline": 58.7778,
+      "baseline_low": 56.399,
+      "baseline_high": 61.157
+    },
+    {
+      "date": "2026-01-16",
+      "value": 53.7,
+      "baseline": 58.6296,
+      "baseline_low": 56.064,
+      "baseline_high": 61.196
+    },
+    {
+      "date": "2026-01-17",
+      "value": 58.1,
+      "baseline": 58.6222,
+      "baseline_low": 56.055,
+      "baseline_high": 61.189
+    },
+    {
+      "date": "2026-01-18",
+      "value": 61.6,
+      "baseline": 58.7333,
+      "baseline_low": 56.103,
+      "baseline_high": 61.364
+    },
+    {
+      "date": "2026-01-19",
+      "value": 57.9,
+      "baseline": 58.6667,
+      "baseline_low": 56.039,
+      "baseline_high": 61.294
+    },
+    {
+      "date": "2026-01-20",
+      "value": 61.1,
+      "baseline": 58.7536,
+      "baseline_low": 56.134,
+      "baseline_high": 61.373
+    },
+    {
+      "date": "2026-01-21",
+      "value": 60.9,
+      "baseline": 58.8286,
+      "baseline_low": 56.178,
+      "baseline_high": 61.479
+    },
+    {
+      "date": "2026-01-22",
+      "value": 60.8,
+      "baseline": 58.7357,
+      "baseline_low": 56.209,
+      "baseline_high": 61.263
+    },
+    {
+      "date": "2026-01-23",
+      "value": 60.0,
+      "baseline": 58.85,
+      "baseline_low": 56.341,
+      "baseline_high": 61.359
+    },
+    {
+      "date": "2026-01-24",
+      "value": 56.0,
+      "baseline": 58.7929,
+      "baseline_low": 56.237,
+      "baseline_high": 61.349
+    },
+    {
+      "date": "2026-01-25",
+      "value": 59.4,
+      "baseline": 58.8357,
+      "baseline_low": 56.28,
+      "baseline_high": 61.391
+    },
+    {
+      "date": "2026-01-26",
+      "value": 57.4,
+      "baseline": 58.9321,
+      "baseline_low": 56.49,
+      "baseline_high": 61.374
+    },
+    {
+      "date": "2026-01-27",
+      "value": 55.7,
+      "baseline": 58.825,
+      "baseline_low": 56.308,
+      "baseline_high": 61.342
+    },
+    {
+      "date": "2026-01-28",
+      "value": 58.7,
+      "baseline": 58.7071,
+      "baseline_low": 56.268,
+      "baseline_high": 61.146
+    },
+    {
+      "date": "2026-01-29",
+      "value": null,
+      "baseline": 58.563,
+      "baseline_low": 56.202,
+      "baseline_high": 60.924
+    },
+    {
+      "date": "2026-01-30",
+      "value": 58.6,
+      "baseline": 58.5481,
+      "baseline_low": 56.189,
+      "baseline_high": 60.908
+    },
+    {
+      "date": "2026-01-31",
+      "value": 61.4,
+      "baseline": 58.6037,
+      "baseline_low": 56.194,
+      "baseline_high": 61.013
+    },
+    {
+      "date": "2026-02-01",
+      "value": 62.3,
+      "baseline": 58.7593,
+      "baseline_low": 56.25,
+      "baseline_high": 61.269
+    },
+    {
+      "date": "2026-02-02",
+      "value": 57.2,
+      "baseline": 58.8963,
+      "baseline_low": 56.592,
+      "baseline_high": 61.2
+    },
+    {
+      "date": "2026-02-03",
+      "value": 58.6,
+      "baseline": 58.7667,
+      "baseline_low": 56.553,
+      "baseline_high": 60.98
+    },
+    {
+      "date": "2026-02-04",
+      "value": 58.1,
+      "baseline": 58.8,
+      "baseline_low": 56.605,
+      "baseline_high": 60.995
+    },
+    {
+      "date": "2026-02-05",
+      "value": 54.9,
+      "baseline": 58.7778,
+      "baseline_low": 56.545,
+      "baseline_high": 61.011
+    },
+    {
+      "date": "2026-02-06",
+      "value": 61.4,
+      "baseline": 58.863,
+      "baseline_low": 56.574,
+      "baseline_high": 61.152
+    },
+    {
+      "date": "2026-02-07",
+      "value": 55.9,
+      "baseline": 58.6778,
+      "baseline_low": 56.358,
+      "baseline_high": 60.997
+    },
+    {
+      "date": "2026-02-08",
+      "value": 64.0,
+      "baseline": 58.8741,
+      "baseline_low": 56.338,
+      "baseline_high": 61.41
+    },
+    {
+      "date": "2026-02-09",
+      "value": 53.5,
+      "baseline": 58.7333,
+      "baseline_low": 56.008,
+      "baseline_high": 61.458
+    },
+    {
+      "date": "2026-02-10",
+      "value": 60.7,
+      "baseline": 58.7259,
+      "baseline_low": 56.007,
+      "baseline_high": 61.445
+    },
+    {
+      "date": "2026-02-11",
+      "value": 63.5,
+      "baseline": 58.9852,
+      "baseline_low": 56.155,
+      "baseline_high": 61.815
+    },
+    {
+      "date": "2026-02-12",
+      "value": 60.8,
+      "baseline": 58.9704,
+      "baseline_low": 56.151,
+      "baseline_high": 61.789
+    },
+    {
+      "date": "2026-02-13",
+      "value": 62.4,
+      "baseline": 59.2926,
+      "baseline_low": 56.605,
+      "baseline_high": 61.98
+    },
+    {
+      "date": "2026-02-14",
+      "value": 61.0,
+      "baseline": 59.4,
+      "baseline_low": 56.704,
+      "baseline_high": 62.096
+    },
+    {
+      "date": "2026-02-15",
+      "value": 61.5,
+      "baseline": 59.3963,
+      "baseline_low": 56.703,
+      "baseline_high": 62.089
+    },
+    {
+      "date": "2026-02-16",
+      "value": 57.7,
+      "baseline": 59.3889,
+      "baseline_low": 56.691,
+      "baseline_high": 62.087
+    },
+    {
+      "date": "2026-02-17",
+      "value": 61.9,
+      "baseline": 59.4185,
+      "baseline_low": 56.697,
+      "baseline_high": 62.14
+    },
+    {
+      "date": "2026-02-18",
+      "value": 54.1,
+      "baseline": 59.1667,
+      "baseline_low": 56.278,
+      "baseline_high": 62.055
+    },
+    {
+      "date": "2026-02-19",
+      "value": 57.9,
+      "baseline": 59.0593,
+      "baseline_low": 56.18,
+      "baseline_high": 61.939
+    },
+    {
+      "date": "2026-02-20",
+      "value": 63.5,
+      "baseline": 59.1889,
+      "baseline_low": 56.189,
+      "baseline_high": 62.189
+    },
+    {
+      "date": "2026-02-21",
+      "value": 55.3,
+      "baseline": 59.163,
+      "baseline_low": 56.132,
+      "baseline_high": 62.194
+    },
+    {
+      "date": "2026-02-22",
+      "value": null,
+      "baseline": 59.1538,
+      "baseline_low": 56.063,
+      "baseline_high": 62.245
+    },
+    {
+      "date": "2026-02-23",
+      "value": 58.8,
+      "baseline": 59.2077,
+      "baseline_low": 56.137,
+      "baseline_high": 62.279
+    },
+    {
+      "date": "2026-02-24",
+      "value": null,
+      "baseline": 59.348,
+      "baseline_low": 56.3,
+      "baseline_high": 62.396
+    },
+    {
+      "date": "2026-02-25",
+      "value": 61.0,
+      "baseline": 59.44,
+      "baseline_low": 56.377,
+      "baseline_high": 62.502
+    },
+    {
+      "date": "2026-02-26",
+      "value": 59.5,
+      "baseline": 59.4423,
+      "baseline_low": 56.442,
+      "baseline_high": 62.443
+    },
+    {
+      "date": "2026-02-27",
+      "value": 56.1,
+      "baseline": 59.3462,
+      "baseline_low": 56.278,
+      "baseline_high": 62.414
+    },
+    {
+      "date": "2026-02-28",
+      "value": 55.8,
+      "baseline": 59.1308,
+      "baseline_low": 56.017,
+      "baseline_high": 62.245
+    },
+    {
+      "date": "2026-03-01",
+      "value": 61.2,
+      "baseline": 59.0885,
+      "baseline_low": 56.012,
+      "baseline_high": 62.165
+    },
+    {
+      "date": "2026-03-02",
+      "value": 61.2,
+      "baseline": 59.2423,
+      "baseline_low": 56.164,
+      "baseline_high": 62.321
+    },
+    {
+      "date": "2026-03-03",
+      "value": 60.4,
+      "baseline": 59.3115,
+      "baseline_low": 56.228,
+      "baseline_high": 62.395
+    },
+    {
+      "date": "2026-03-04",
+      "value": 55.6,
+      "baseline": 59.2154,
+      "baseline_low": 56.054,
+      "baseline_high": 62.377
+    },
+    {
+      "date": "2026-03-05",
+      "value": 60.8,
+      "baseline": 59.4423,
+      "baseline_low": 56.394,
+      "baseline_high": 62.491
+    },
+    {
+      "date": "2026-03-06",
+      "value": 58.4,
+      "baseline": 59.3269,
+      "baseline_low": 56.299,
+      "baseline_high": 62.355
+    },
+    {
+      "date": "2026-03-07",
+      "value": 59.1,
+      "baseline": 59.45,
+      "baseline_low": 56.503,
+      "baseline_high": 62.397
+    },
+    {
+      "date": "2026-03-08",
+      "value": 51.8,
+      "baseline": 58.9808,
+      "baseline_low": 55.823,
+      "baseline_high": 62.139
+    },
+    {
+      "date": "2026-03-09",
+      "value": 53.7,
+      "baseline": 58.9885,
+      "baseline_low": 55.844,
+      "baseline_high": 62.133
+    },
+    {
+      "date": "2026-03-10",
+      "value": 59.2,
+      "baseline": 58.9308,
+      "baseline_low": 55.806,
+      "baseline_high": 62.056
+    },
+    {
+      "date": "2026-03-11",
+      "value": 62.9,
+      "baseline": 58.9077,
+      "baseline_low": 55.816,
+      "baseline_high": 62.0
+    },
+    {
+      "date": "2026-03-12",
+      "value": 56.3,
+      "baseline": 58.7346,
+      "baseline_low": 55.627,
+      "baseline_high": 61.842
+    },
+    {
+      "date": "2026-03-13",
+      "value": 57.3,
+      "baseline": 58.5385,
+      "baseline_low": 55.511,
+      "baseline_high": 61.566
+    },
+    {
+      "date": "2026-03-14",
+      "value": 59.8,
+      "baseline": 58.4923,
+      "baseline_low": 55.495,
+      "baseline_high": 61.489
+    },
+    {
+      "date": "2026-03-15",
+      "value": 56.7,
+      "baseline": 58.3077,
+      "baseline_low": 55.356,
+      "baseline_high": 61.26
+    },
+    {
+      "date": "2026-03-16",
+      "value": 59.1,
+      "baseline": 58.3615,
+      "baseline_low": 55.408,
+      "baseline_high": 61.315
+    },
+    {
+      "date": "2026-03-17",
+      "value": 58.5,
+      "baseline": 58.2308,
+      "baseline_low": 55.367,
+      "baseline_high": 61.095
+    },
+    {
+      "date": "2026-03-18",
+      "value": 56.3,
+      "baseline": 58.3154,
+      "baseline_low": 55.547,
+      "baseline_high": 61.083
+    },
+    {
+      "date": "2026-03-19",
+      "value": 63.8,
+      "baseline": 58.5423,
+      "baseline_low": 55.575,
+      "baseline_high": 61.51
+    },
+    {
+      "date": "2026-03-20",
+      "value": 59.4,
+      "baseline": 58.3846,
+      "baseline_low": 55.587,
+      "baseline_high": 61.182
+    },
+    {
+      "date": "2026-03-21",
+      "value": 64.6,
+      "baseline": 58.7423,
+      "baseline_low": 55.766,
+      "baseline_high": 61.718
+    },
+    {
+      "date": "2026-03-22",
+      "value": 61.9,
+      "baseline": 58.8593,
+      "baseline_low": 55.878,
+      "baseline_high": 61.84
+    },
+    {
+      "date": "2026-03-23",
+      "value": 59.0,
+      "baseline": 58.8667,
+      "baseline_low": 55.886,
+      "baseline_high": 61.848
+    },
+    {
+      "date": "2026-03-24",
+      "value": 57.7,
+      "baseline": 58.825,
+      "baseline_low": 55.892,
+      "baseline_high": 61.759
+    },
+    {
+      "date": "2026-03-25",
+      "value": 50.2,
+      "baseline": 58.4393,
+      "baseline_low": 55.118,
+      "baseline_high": 61.761
+    },
+    {
+      "date": "2026-03-26",
+      "value": 58.2,
+      "baseline": 58.3929,
+      "baseline_low": 55.078,
+      "baseline_high": 61.708
+    },
+    {
+      "date": "2026-03-27",
+      "value": 59.9,
+      "baseline": 58.5286,
+      "baseline_low": 55.233,
+      "baseline_high": 61.824
+    },
+    {
+      "date": "2026-03-28",
+      "value": 52.6,
+      "baseline": 58.4143,
+      "baseline_low": 54.969,
+      "baseline_high": 61.86
+    },
+    {
+      "date": "2026-03-29",
+      "value": 59.1,
+      "baseline": 58.3393,
+      "baseline_low": 54.934,
+      "baseline_high": 61.745
+    },
+    {
+      "date": "2026-03-30",
+      "value": 61.5,
+      "baseline": 58.35,
+      "baseline_low": 54.935,
+      "baseline_high": 61.765
+    },
+    {
+      "date": "2026-03-31",
+      "value": 62.3,
+      "baseline": 58.4179,
+      "baseline_low": 54.942,
+      "baseline_high": 61.894
+    },
+    {
+      "date": "2026-04-01",
+      "value": 64.3,
+      "baseline": 58.7286,
+      "baseline_low": 55.127,
+      "baseline_high": 62.33
+    },
+    {
+      "date": "2026-04-02",
+      "value": 58.3,
+      "baseline": 58.6393,
+      "baseline_low": 55.06,
+      "baseline_high": 62.218
+    },
+    {
+      "date": "2026-04-03",
+      "value": 58.8,
+      "baseline": 58.6536,
+      "baseline_low": 55.075,
+      "baseline_high": 62.232
+    },
+    {
+      "date": "2026-04-04",
+      "value": 58.7,
+      "baseline": 58.6393,
+      "baseline_low": 55.062,
+      "baseline_high": 62.217
+    },
+    {
+      "date": "2026-04-05",
+      "value": 63.7,
+      "baseline": 59.0643,
+      "baseline_low": 55.625,
+      "baseline_high": 62.503
+    },
+    {
+      "date": "2026-04-06",
+      "value": 57.0,
+      "baseline": 59.1821,
+      "baseline_low": 55.88,
+      "baseline_high": 62.484
+    },
+    {
+      "date": "2026-04-07",
+      "value": 58.9,
+      "baseline": 59.1714,
+      "baseline_low": 55.869,
+      "baseline_high": 62.474
+    },
+    {
+      "date": "2026-04-08",
+      "value": 57.9,
+      "baseline": 58.9929,
+      "baseline_low": 55.765,
+      "baseline_high": 62.221
+    },
+    {
+      "date": "2026-04-09",
+      "value": 59.0,
+      "baseline": 59.0893,
+      "baseline_low": 55.905,
+      "baseline_high": 62.274
+    },
+    {
+      "date": "2026-04-10",
+      "value": null,
+      "baseline": 59.1556,
+      "baseline_low": 55.93,
+      "baseline_high": 62.381
+    },
+    {
+      "date": "2026-04-11",
+      "value": 59.1,
+      "baseline": 59.1296,
+      "baseline_low": 55.907,
+      "baseline_high": 62.353
+    },
+    {
+      "date": "2026-04-12",
+      "value": 58.8,
+      "baseline": 59.2074,
+      "baseline_low": 56.02,
+      "baseline_high": 62.395
+    },
+    {
+      "date": "2026-04-13",
+      "value": 55.2,
+      "baseline": 59.063,
+      "baseline_low": 55.784,
+      "baseline_high": 62.342
+    },
+    {
+      "date": "2026-04-14",
+      "value": 59.2,
+      "baseline": 59.0889,
+      "baseline_low": 55.811,
+      "baseline_high": 62.366
+    },
+    {
+      "date": "2026-04-15",
+      "value": 62.1,
+      "baseline": 59.3037,
+      "baseline_low": 56.026,
+      "baseline_high": 62.581
+    },
+    {
+      "date": "2026-04-16",
+      "value": 62.1,
+      "baseline": 59.2407,
+      "baseline_low": 56.037,
+      "baseline_high": 62.444
+    },
+    {
+      "date": "2026-04-17",
+      "value": 59.9,
+      "baseline": 59.2593,
+      "baseline_low": 56.053,
+      "baseline_high": 62.465
+    },
+    {
+      "date": "2026-04-18",
+      "value": 59.4,
+      "baseline": 59.0667,
+      "baseline_low": 56.043,
+      "baseline_high": 62.09
+    },
+    {
+      "date": "2026-04-19",
+      "value": 62.2,
+      "baseline": 59.0778,
+      "baseline_low": 56.043,
+      "baseline_high": 62.113
+    },
+    {
+      "date": "2026-04-20",
+      "value": 64.4,
+      "baseline": 59.2778,
+      "baseline_low": 56.075,
+      "baseline_high": 62.481
+    },
+    {
+      "date": "2026-04-21",
+      "value": 59.2,
+      "baseline": 59.3333,
+      "baseline_low": 56.146,
+      "baseline_high": 62.521
+    },
+    {
+      "date": "2026-04-22",
+      "value": 54.8,
+      "baseline": 59.5037,
+      "baseline_low": 56.727,
+      "baseline_high": 62.281
+    },
+    {
+      "date": "2026-04-23",
+      "value": 58.3,
+      "baseline": 59.5074,
+      "baseline_low": 56.732,
+      "baseline_high": 62.283
+    },
+    {
+      "date": "2026-04-24",
+      "value": 60.0,
+      "baseline": 59.5111,
+      "baseline_low": 56.735,
+      "baseline_high": 62.287
+    },
+    {
+      "date": "2026-04-25",
+      "value": 63.1,
+      "baseline": 59.9,
+      "baseline_low": 57.408,
+      "baseline_high": 62.392
+    },
+    {
+      "date": "2026-04-26",
+      "value": 55.4,
+      "baseline": 59.763,
+      "baseline_low": 57.128,
+      "baseline_high": 62.398
+    },
+    {
+      "date": "2026-04-27",
+      "value": 62.6,
+      "baseline": 59.8037,
+      "baseline_low": 57.133,
+      "baseline_high": 62.475
+    },
+    {
+      "date": "2026-04-28",
+      "value": 58.4,
+      "baseline": 59.6593,
+      "baseline_low": 57.023,
+      "baseline_high": 62.295
+    },
+    {
+      "date": "2026-04-29",
+      "value": 58.6,
+      "baseline": 59.4481,
+      "baseline_low": 56.975,
+      "baseline_high": 61.921
+    },
+    {
+      "date": "2026-04-30",
+      "value": 58.0,
+      "baseline": 59.437,
+      "baseline_low": 56.958,
+      "baseline_high": 61.916
+    },
+    {
+      "date": "2026-05-01",
+      "value": 62.7,
+      "baseline": 59.5815,
+      "baseline_low": 57.028,
+      "baseline_high": 62.135
+    },
+    {
+      "date": "2026-05-02",
+      "value": 57.0,
+      "baseline": 59.5185,
+      "baseline_low": 56.922,
+      "baseline_high": 62.115
+    },
+    {
+      "date": "2026-05-03",
+      "value": 61.4,
+      "baseline": 59.4333,
+      "baseline_low": 56.944,
+      "baseline_high": 61.923
+    },
+    {
+      "date": "2026-05-04",
+      "value": 61.4,
+      "baseline": 59.5963,
+      "baseline_low": 57.128,
+      "baseline_high": 62.064
+    },
+    {
+      "date": "2026-05-05",
+      "value": null,
+      "baseline": 59.6231,
+      "baseline_low": 57.11,
+      "baseline_high": 62.136
+    },
+    {
+      "date": "2026-05-06",
+      "value": null,
+      "baseline": 59.692,
+      "baseline_low": 57.153,
+      "baseline_high": 62.231
+    },
+    {
+      "date": "2026-05-07",
+      "value": 58.1,
+      "baseline": 59.656,
+      "baseline_low": 57.1,
+      "baseline_high": 62.212
+    },
+    {
+      "date": "2026-05-08",
+      "value": 61.8,
+      "baseline": 59.7385,
+      "baseline_low": 57.199,
+      "baseline_high": 62.278
+    },
+    {
+      "date": "2026-05-09",
+      "value": 59.2,
+      "baseline": 59.7423,
+      "baseline_low": 57.204,
+      "baseline_high": 62.281
+    },
+    {
+      "date": "2026-05-10",
+      "value": 60.1,
+      "baseline": 59.7923,
+      "baseline_low": 57.26,
+      "baseline_high": 62.324
+    },
+    {
+      "date": "2026-05-11",
+      "value": 59.4,
+      "baseline": 59.9538,
+      "baseline_low": 57.599,
+      "baseline_high": 62.309
+    },
+    {
+      "date": "2026-05-12",
+      "value": 63.5,
+      "baseline": 60.1192,
+      "baseline_low": 57.67,
+      "baseline_high": 62.568
+    },
+    {
+      "date": "2026-05-13",
+      "value": 61.9,
+      "baseline": 60.1115,
+      "baseline_low": 57.669,
+      "baseline_high": 62.554
+    },
+    {
+      "date": "2026-05-14",
+      "value": 64.5,
+      "baseline": 60.2038,
+      "baseline_low": 57.64,
+      "baseline_high": 62.767
+    },
+    {
+      "date": "2026-05-15",
+      "value": 62.3,
+      "baseline": 60.2962,
+      "baseline_low": 57.701,
+      "baseline_high": 62.891
+    },
+    {
+      "date": "2026-05-16",
+      "value": 57.7,
+      "baseline": 60.2308,
+      "baseline_low": 57.591,
+      "baseline_high": 62.87
+    },
+    {
+      "date": "2026-05-17",
+      "value": null,
+      "baseline": 60.152,
+      "baseline_low": 57.489,
+      "baseline_high": 62.815
+    },
+    {
+      "date": "2026-05-18",
+      "value": 60.0,
+      "baseline": 59.976,
+      "baseline_low": 57.465,
+      "baseline_high": 62.487
+    },
+    {
+      "date": "2026-05-19",
+      "value": 61.2,
+      "baseline": 60.056,
+      "baseline_low": 57.538,
+      "baseline_high": 62.573
+    },
+    {
+      "date": "2026-05-20",
+      "value": 60.3,
+      "baseline": 60.276,
+      "baseline_low": 58.009,
+      "baseline_high": 62.543
+    },
+    {
+      "date": "2026-05-21",
+      "value": 62.9,
+      "baseline": 60.46,
+      "baseline_low": 58.174,
+      "baseline_high": 62.746
+    },
+    {
+      "date": "2026-05-22",
+      "value": 60.8,
+      "baseline": 60.492,
+      "baseline_low": 58.207,
+      "baseline_high": 62.777
+    },
+    {
+      "date": "2026-05-23",
+      "value": 60.9,
+      "baseline": 60.404,
+      "baseline_low": 58.182,
+      "baseline_high": 62.626
+    },
+    {
+      "date": "2026-05-24",
+      "value": 62.5,
+      "baseline": 60.688,
+      "baseline_low": 58.69,
+      "baseline_high": 62.686
+    },
+    {
+      "date": "2026-05-25",
+      "value": 61.3,
+      "baseline": 60.636,
+      "baseline_low": 58.673,
+      "baseline_high": 62.599
+    },
+    {
+      "date": "2026-05-26",
+      "value": 59.4,
+      "baseline": 60.676,
+      "baseline_low": 58.751,
+      "baseline_high": 62.602
+    },
+    {
+      "date": "2026-05-27",
+      "value": 63.5,
+      "baseline": 60.872,
+      "baseline_low": 58.917,
+      "baseline_high": 62.827
+    },
+    {
+      "date": "2026-05-28",
+      "value": 65.0,
+      "baseline": 61.152,
+      "baseline_low": 59.126,
+      "baseline_high": 63.178
+    },
+    {
+      "date": "2026-05-29",
+      "value": 60.9,
+      "baseline": 61.08,
+      "baseline_low": 59.079,
+      "baseline_high": 63.081
+    },
+    {
+      "date": "2026-05-30",
+      "value": 63.0,
+      "baseline": 61.32,
+      "baseline_low": 59.475,
+      "baseline_high": 63.165
+    },
+    {
+      "date": "2026-05-31",
+      "value": 57.6,
+      "baseline": 61.168,
+      "baseline_low": 59.179,
+      "baseline_high": 63.157
+    },
+    {
+      "date": "2026-06-01",
+      "value": 62.2,
+      "baseline": 61.2,
+      "baseline_low": 59.201,
+      "baseline_high": 63.199
+    },
+    {
+      "date": "2026-06-02",
+      "value": 65.0,
+      "baseline": 61.3462,
+      "baseline_low": 59.251,
+      "baseline_high": 63.442
+    },
+    {
+      "date": "2026-06-03",
+      "value": 62.8,
+      "baseline": 61.4,
+      "baseline_low": 59.326,
+      "baseline_high": 63.474
+    },
+    {
+      "date": "2026-06-04",
+      "value": 63.8,
+      "baseline": 61.6111,
+      "baseline_low": 59.597,
+      "baseline_high": 63.625
+    },
+    {
+      "date": "2026-06-05",
+      "value": 64.4,
+      "baseline": 61.7074,
+      "baseline_low": 59.623,
+      "baseline_high": 63.792
+    },
+    {
+      "date": "2026-06-06",
+      "value": 67.8,
+      "baseline": 62.0259,
+      "baseline_low": 59.697,
+      "baseline_high": 64.355
+    },
+    {
+      "date": "2026-06-07",
+      "value": 60.8,
+      "baseline": 62.0519,
+      "baseline_low": 59.741,
+      "baseline_high": 64.363
+    },
+    {
+      "date": "2026-06-08",
+      "value": 58.6,
+      "baseline": 62.0222,
+      "baseline_low": 59.671,
+      "baseline_high": 64.373
+    },
+    {
+      "date": "2026-06-09",
+      "value": 64.5,
+      "baseline": 62.0593,
+      "baseline_low": 59.676,
+      "baseline_high": 64.442
+    },
+    {
+      "date": "2026-06-10",
+      "value": 61.3,
+      "baseline": 62.037,
+      "baseline_low": 59.65,
+      "baseline_high": 64.424
+    },
+    {
+      "date": "2026-06-11",
+      "value": 62.9,
+      "baseline": 61.9778,
+      "baseline_low": 59.635,
+      "baseline_high": 64.321
+    },
+    {
+      "date": "2026-06-12",
+      "value": 64.4,
+      "baseline": 62.0556,
+      "baseline_low": 59.667,
+      "baseline_high": 64.444
+    },
+    {
+      "date": "2026-06-13",
+      "value": 57.7,
+      "baseline": 62.0556,
+      "baseline_low": 59.667,
+      "baseline_high": 64.444
+    },
+    {
+      "date": "2026-06-14",
+      "value": 62.2,
+      "baseline": 62.0607,
+      "baseline_low": 59.716,
+      "baseline_high": 64.405
+    },
+    {
+      "date": "2026-06-15",
+      "value": 64.3,
+      "baseline": 62.2143,
+      "baseline_low": 59.869,
+      "baseline_high": 64.559
+    },
+    {
+      "date": "2026-06-16",
+      "value": 60.0,
+      "baseline": 62.1714,
+      "baseline_low": 59.796,
+      "baseline_high": 64.546
+    },
+    {
+      "date": "2026-06-17",
+      "value": 63.9,
+      "baseline": 62.3,
+      "baseline_low": 59.933,
+      "baseline_high": 64.667
+    },
+    {
+      "date": "2026-06-18",
+      "value": 65.5,
+      "baseline": 62.3929,
+      "baseline_low": 59.951,
+      "baseline_high": 64.834
+    },
+    {
+      "date": "2026-06-19",
+      "value": 64.6,
+      "baseline": 62.5286,
+      "baseline_low": 60.073,
+      "baseline_high": 64.984
+    },
+    {
+      "date": "2026-06-20",
+      "value": 62.4,
+      "baseline": 62.5821,
+      "baseline_low": 60.147,
+      "baseline_high": 65.017
+    },
+    {
+      "date": "2026-06-21",
+      "value": 65.0,
+      "baseline": 62.6714,
+      "baseline_low": 60.194,
+      "baseline_high": 65.148
+    },
+    {
+      "date": "2026-06-22",
+      "value": 62.6,
+      "baseline": 62.7179,
+      "baseline_low": 60.255,
+      "baseline_high": 65.18
+    },
+    {
+      "date": "2026-06-23",
+      "value": 69.1,
+      "baseline": 63.0643,
+      "baseline_low": 60.411,
+      "baseline_high": 65.718
+    },
+    {
+      "date": "2026-06-24",
+      "value": 63.3,
+      "baseline": 63.0571,
+      "baseline_low": 60.405,
+      "baseline_high": 65.71
+    },
+    {
+      "date": "2026-06-25",
+      "value": null,
+      "baseline": 62.9852,
+      "baseline_low": 60.31,
+      "baseline_high": 65.66
+    },
+    {
+      "date": "2026-06-26",
+      "value": 64.8,
+      "baseline": 63.1296,
+      "baseline_low": 60.466,
+      "baseline_high": 65.793
+    },
+    {
+      "date": "2026-06-27",
+      "value": 62.8,
+      "baseline": 63.1222,
+      "baseline_low": 60.458,
+      "baseline_high": 65.786
+    },
+    {
+      "date": "2026-06-28",
+      "value": 67.8,
+      "baseline": 63.5,
+      "baseline_low": 60.928,
+      "baseline_high": 66.073
+    },
+    {
+      "date": "2026-06-29",
+      "value": 63.0,
+      "baseline": 63.5296,
+      "baseline_low": 60.968,
+      "baseline_high": 66.091
+    },
+    {
+      "date": "2026-06-30",
+      "value": 64.3,
+      "baseline": 63.5037,
+      "baseline_low": 60.954,
+      "baseline_high": 66.053
+    },
+    {
+      "date": "2026-07-01",
+      "value": 64.6,
+      "baseline": 63.5704,
+      "baseline_low": 61.016,
+      "baseline_high": 66.124
+    },
+    {
+      "date": "2026-07-02",
+      "value": 64.8,
+      "baseline": 63.6074,
+      "baseline_low": 61.043,
+      "baseline_high": 66.172
+    },
+    {
+      "date": "2026-07-03",
+      "value": 65.5,
+      "baseline": 63.6481,
+      "baseline_low": 61.062,
+      "baseline_high": 66.234
+    },
+    {
+      "date": "2026-07-04",
+      "value": 65.7,
+      "baseline": 63.5704,
+      "baseline_low": 61.084,
+      "baseline_high": 66.057
+    },
+    {
+      "date": "2026-07-05",
+      "value": 65.7,
+      "baseline": 63.7519,
+      "baseline_low": 61.297,
+      "baseline_high": 66.207
+    },
+    {
+      "date": "2026-07-06",
+      "value": 65.9,
+      "baseline": 64.0222,
+      "baseline_low": 61.762,
+      "baseline_high": 66.282
+    },
+    {
+      "date": "2026-07-07",
+      "value": 67.7,
+      "baseline": 64.1407,
+      "baseline_low": 61.773,
+      "baseline_high": 66.508
+    },
+    {
+      "date": "2026-07-08",
+      "value": 64.6,
+      "baseline": 64.263,
+      "baseline_low": 61.964,
+      "baseline_high": 66.562
+    },
+    {
+      "date": "2026-07-09",
+      "value": 63.8,
+      "baseline": 64.2963,
+      "baseline_low": 62.011,
+      "baseline_high": 66.582
+    },
+    {
+      "date": "2026-07-10",
+      "value": 65.3,
+      "baseline": 64.3296,
+      "baseline_low": 62.036,
+      "baseline_high": 66.623
+    },
+    {
+      "date": "2026-07-11",
+      "value": 61.9,
+      "baseline": 64.4852,
+      "baseline_low": 62.543,
+      "baseline_high": 66.427
+    },
+    {
+      "date": "2026-07-12",
+      "value": 68.8,
+      "baseline": 64.7296,
+      "baseline_low": 62.674,
+      "baseline_high": 66.785
+    },
+    {
+      "date": "2026-07-13",
+      "value": 67.3,
+      "baseline": 64.8407,
+      "baseline_low": 62.729,
+      "baseline_high": 66.952
+    },
+    {
+      "date": "2026-07-14",
+      "value": 66.2,
+      "baseline": 65.0704,
+      "baseline_low": 63.18,
+      "baseline_high": 66.961
+    },
+    {
+      "date": "2026-07-15",
+      "value": 68.7,
+      "baseline": 65.2481,
+      "baseline_low": 63.249,
+      "baseline_high": 67.247
+    },
+    {
+      "date": "2026-07-16",
+      "value": 64.5,
+      "baseline": 65.2111,
+      "baseline_low": 63.208,
+      "baseline_high": 67.214
+    },
+    {
+      "date": "2026-07-17",
+      "value": 64.0,
+      "baseline": 65.1889,
+      "baseline_low": 63.175,
+      "baseline_high": 67.202
+    }
+  ],
+  "flags": [
+    {
+      "date": "2026-07-17",
+      "area": "cardio",
+      "risk_level": "red",
+      "headline": "Resting heart rate averaging +6 bpm higher than three months ago."
+    }
+  ]
+}

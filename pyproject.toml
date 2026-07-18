@@ -1,0 +1,15 @@
+[tool.pytest.ini_options]
+# In-process fast test gate (complements the live-stack scripts/ demo checks).
+# pythonpath="." so `import app` / `import synthetic` work like PYTHONPATH=. does.
+pythonpath = ["."]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore:X does not have valid feature names:UserWarning",
+    "ignore:invalid value encountered:RuntimeWarning",
+]
+markers = [
+    "integration: exercises the DB / full app (needs Postgres 5433 + Redis 6380)",
+]

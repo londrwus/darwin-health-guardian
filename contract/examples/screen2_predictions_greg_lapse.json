@@ -1,0 +1,130 @@
+{
+  "user_id": 10,
+  "as_of": "2026-07-08",
+  "cards": [
+    {
+      "area": "engagement",
+      "title": "Staying connected",
+      "locked": false,
+      "risk_level": "amber",
+      "trend": "worsening",
+      "headline": "No new health data for 10 days.",
+      "action": "Open the app and let your device sync so we can keep watching.",
+      "citation": {
+        "short": "Eysenbach, JMIR 2005 (Law of Attrition)",
+        "url": "https://www.jmir.org/2005/1/e11/",
+        "finding": "People who stay engaged with a health plan get far better results than those who drift away."
+      },
+      "evidence": [
+        "No new health data for 10 days"
+      ],
+      "technical_detail": "last_date 2026-07-08, gap 10d (R8 threshold 5d).",
+      "source_rule": "R8"
+    },
+    {
+      "area": "cardio",
+      "title": "Heart trend",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your resting heart rate is holding steady.",
+      "action": "Keep up your regular movement.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "cycle",
+      "title": "Cycle & temperature",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your cycle and temperature pattern look regular.",
+      "action": "Nothing to do \u2014 we'll keep watching.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "fall_risk",
+      "title": "Steadiness & falls",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your steadiness looks good.",
+      "action": "Keep up strength and balance activity.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null
+    },
+    {
+      "area": "illness",
+      "title": "Coming down with something",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "No early signs of illness \u2014 breathing and heart rate look normal.",
+      "action": "Keep going as you are.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "mobility",
+      "title": "Walking & strength",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your walking pace and strength look steady.",
+      "action": "Keep walking most days.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "recovery",
+      "title": "Recovery & energy",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "You're recovering well \u2014 good energy balance.",
+      "action": "Keep balancing training and rest.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "sleep",
+      "title": "Sleep rhythm",
+      "locked": false,
+      "risk_level": "red",
+      "trend": "worsening",
+      "headline": "Our model sees an early adverse trend in your recent data.",
+      "action": "Keep your bedtime consistent.",
+      "citation": null,
+      "evidence": [
+        "Our model sees an early adverse trend in your recent data."
+      ],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.904
+    }
+  ],
+  "timing": {
+    "fetch_ms": 7.4,
+    "rules_ms": 0.1,
+    "model_ms": 14.0,
+    "total_ms": 21.5
+  }
+}

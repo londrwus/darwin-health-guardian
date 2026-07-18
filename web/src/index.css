@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* v3 "Litmus" design tokens — extracted from the Paper mobile-screens design file.
+   Warm paper ground, near-black ink, mono tags; status colour is the only colour. */
+@theme {
+  --font-display: "Instrument Sans", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-paper: #f5f2ef;
+  --color-ink: #1d1d1f;
+  --color-card: #ffffff;
+  --color-card-subdued: #fbfaf8;
+
+  /* muted ink ramp (dark → light) */
+  --color-ink-2: #6b675f;
+  --color-ink-muted: #8a867e;
+  --color-ink-3: #9a958b;
+  --color-axis: #a8a399;
+
+  /* warm-grey surfaces & lines */
+  --color-track: #ebe7e0;
+  --color-border: #e8e4dd;
+  --color-border-nav: #e3ded5;
+  --color-border-locked: #ddd8cf;
+  --color-gridline: #efece6;
+  --color-divider: #f0ede7;
+  --color-checkbox: #cfc9bf;
+
+  --color-risk-green: #16a34a;
+  --color-risk-amber: #d97706;
+  --color-risk-red: #dc2626;
+  --color-risk-green-text: #166534;
+  --color-risk-amber-text: #92580a;
+  --color-risk-red-text: #a61b1b;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-synthesis: none;
+}
+
+/* Phone-first: the app is a 390px column. On desktop it renders as a centered
+   phone-width column on the paper background (matches the Paper artboards 1:1). */
+#root {
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+}
+
+.app-frame {
+  width: 100%;
+  max-width: 430px;
+  min-height: 100svh;
+  position: relative;
+}

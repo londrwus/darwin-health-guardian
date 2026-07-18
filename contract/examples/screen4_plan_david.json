@@ -1,0 +1,29 @@
+{
+  "user_id": 4,
+  "plan": {
+    "goals": [
+      "Protect your heart health",
+      "Keep walking regularly"
+    ],
+    "summary": "You're doing great by staying active and watching your heart \u2014 let's take small steps together to keep you moving strong.",
+    "call_prefs": {
+      "frequency": "weekly",
+      "quiet_hours": {
+        "end": "08:00",
+        "start": "21:00"
+      },
+      "preferred_time": "18:00"
+    },
+    "focus_areas": [
+      "cardio",
+      "mobility"
+    ],
+    "review_date": "2026-07-25",
+    "weekly_actions": [
+      "Walk for 10 minutes every day",
+      "Check your resting heart rate once a week",
+      "Talk to your GP about your heart rate and walking pace"
+    ]
+  },
+  "updated_at": "2026-07-17T21:11:48.729303+00:00"
+}

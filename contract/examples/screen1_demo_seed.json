@@ -1,0 +1,174 @@
+{
+  "seeded": 8,
+  "users": [
+    {
+      "user_id": 3,
+      "persona": "maya",
+      "name": "Maya",
+      "phone": "+15550100001",
+      "provider": "oura",
+      "days": 300,
+      "metrics": {
+        "steps": 300,
+        "active_energy": 300,
+        "distance": 300,
+        "temp_deviation": 287,
+        "readiness": 300,
+        "sleep_duration": 287,
+        "sleep_efficiency": 287,
+        "resting_hr": 287,
+        "hrv_rmssd": 287,
+        "resp_rate": 287,
+        "sleep_onset_hour": 287
+      }
+    },
+    {
+      "user_id": 4,
+      "persona": "david",
+      "name": "David",
+      "phone": "+15550100002",
+      "provider": "apple",
+      "days": 300,
+      "metrics": {
+        "steps": 2400,
+        "distance": 300,
+        "flights": 300,
+        "active_energy": 300,
+        "walking_speed": 300,
+        "walking_asymmetry": 300,
+        "walking_double_support": 300,
+        "walking_steadiness": 300,
+        "resting_hr": 287,
+        "hrv_sdnn": 287,
+        "resp_rate": 287,
+        "spo2": 300,
+        "wrist_temp": 287,
+        "sleep_stage": 1435
+      }
+    },
+    {
+      "user_id": 5,
+      "persona": "tom",
+      "name": "Tom",
+      "phone": "+15550100003",
+      "provider": "whoop",
+      "days": 300,
+      "metrics": {
+        "strain": 300,
+        "recovery_score": 300,
+        "resting_hr": 300,
+        "hrv_rmssd": 300,
+        "spo2": 300,
+        "sleep_duration": 294,
+        "sleep_efficiency": 294,
+        "resp_rate": 294,
+        "sleep_onset_hour": 294
+      }
+    },
+    {
+      "user_id": 6,
+      "persona": "sarah",
+      "name": "Sarah",
+      "phone": "+15550100004",
+      "provider": "apple",
+      "days": 300,
+      "metrics": {
+        "steps": 2400,
+        "distance": 300,
+        "flights": 300,
+        "active_energy": 300,
+        "walking_speed": 300,
+        "walking_asymmetry": 300,
+        "walking_double_support": 300,
+        "walking_steadiness": 300,
+        "resting_hr": 285,
+        "hrv_sdnn": 285,
+        "resp_rate": 285,
+        "spo2": 300,
+        "wrist_temp": 285,
+        "sleep_stage": 1425
+      }
+    },
+    {
+      "user_id": 7,
+      "persona": "priya",
+      "name": "Priya",
+      "phone": "+15550100005",
+      "provider": "oura",
+      "days": 300,
+      "metrics": {
+        "steps": 300,
+        "active_energy": 300,
+        "distance": 300,
+        "temp_deviation": 287,
+        "readiness": 300,
+        "sleep_duration": 287,
+        "sleep_efficiency": 287,
+        "resting_hr": 287,
+        "hrv_rmssd": 287,
+        "resp_rate": 287,
+        "sleep_onset_hour": 287
+      }
+    },
+    {
+      "user_id": 8,
+      "persona": "james",
+      "name": "James",
+      "phone": "+15550100006",
+      "provider": "apple",
+      "days": 300,
+      "metrics": {
+        "steps": 1200,
+        "distance": 300,
+        "flights": 300,
+        "active_energy": 300,
+        "walking_speed": 300,
+        "walking_asymmetry": 300,
+        "walking_double_support": 300,
+        "walking_steadiness": 300
+      }
+    },
+    {
+      "user_id": 9,
+      "persona": "presenter",
+      "name": "You (Presenter)",
+      "phone": "+447700900123",
+      "provider": "apple",
+      "days": 300,
+      "metrics": {
+        "steps": 1200,
+        "distance": 300,
+        "flights": 300,
+        "active_energy": 300,
+        "walking_speed": 300,
+        "walking_asymmetry": 300,
+        "walking_double_support": 300,
+        "walking_steadiness": 300
+      }
+    },
+    {
+      "user_id": 10,
+      "persona": "greg",
+      "name": "Greg",
+      "phone": "+15550100007",
+      "provider": "apple",
+      "days": 300,
+      "metrics": {
+        "steps": 2400,
+        "distance": 300,
+        "flights": 300,
+        "active_energy": 300,
+        "walking_speed": 300,
+        "walking_asymmetry": 300,
+        "walking_double_support": 300,
+        "walking_steadiness": 300,
+        "spo2": 300,
+        "resting_hr": 284,
+        "hrv_sdnn": 284,
+        "resp_rate": 284,
+        "wrist_temp": 284,
+        "sleep_stage": 1420
+      }
+    }
+  ]
+}

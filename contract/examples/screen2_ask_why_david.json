@@ -1,0 +1,6 @@
+{
+  "answer": "Your heart was flagged because your resting heart rate has increased by an average of 6 beats per minute compared to three months ago. Your current average is 65.2 bpm, which is 6.1 bpm higher than 90 days ago. This change is worth mentioning to your GP at your next visit, but there's no need to worry today.",
+  "grounded": true,
+  "refused": false,
+  "redirect": ""
+}

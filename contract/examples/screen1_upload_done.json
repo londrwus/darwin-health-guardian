@@ -1,0 +1,15 @@
+{
+  "status": "done",
+  "stage": "done",
+  "pct": 100,
+  "user_id": 12,
+  "counts": {
+    "steps": 240,
+    "resting_hr": 30,
+    "hrv_sdnn": 30,
+    "resp_rate": 30,
+    "walking_speed": 30,
+    "sleep_stage": 150
+  },
+  "days": 31
+}

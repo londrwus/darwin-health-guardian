@@ -1,0 +1,134 @@
+{
+  "user_id": 4,
+  "as_of": "2026-07-17",
+  "cards": [
+    {
+      "area": "cardio",
+      "title": "Heart trend",
+      "locked": false,
+      "risk_level": "red",
+      "trend": "worsening",
+      "headline": "Resting heart rate averaging +6 bpm higher than three months ago.",
+      "action": "Bring this trend to your GP at your next visit \u2014 no need to worry today.",
+      "citation": {
+        "short": "Paris Prospective & Framingham cohorts (Jouven, NEJM 2005)",
+        "url": "https://www.nature.com/articles/s41598-024-70806-8",
+        "finding": "A resting heart rate that keeps creeping up over months is linked to higher heart risk."
+      },
+      "evidence": [
+        "Resting heart rate averaging +6 bpm higher than three months ago"
+      ],
+      "technical_detail": "28d-mean RHR 65.2bpm, +6.1 vs 90d ago (R2 threshold +4).",
+      "source_rule": "R2",
+      "model_score": 1.0
+    },
+    {
+      "area": "mobility",
+      "title": "Walking & strength",
+      "locked": false,
+      "risk_level": "red",
+      "trend": "worsening",
+      "headline": "Walking pace down 13% over three months.",
+      "action": "Try adding a short daily walk; mention the change to your GP if it continues.",
+      "citation": {
+        "short": "Studenski et al., JAMA 2011",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3080184/",
+        "finding": "How fast someone walks is one of the best simple clues to their long-term health."
+      },
+      "evidence": [
+        "Walking pace down 13% over three months"
+      ],
+      "technical_detail": "walking_speed rel90 -13.5%, asymmetry rel90 11.0%, steadiness28 89.9%.",
+      "source_rule": "R3",
+      "model_score": 1.0
+    },
+    {
+      "area": "cycle",
+      "title": "Cycle & temperature",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your cycle and temperature pattern look regular.",
+      "action": "Nothing to do \u2014 we'll keep watching.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "engagement",
+      "title": "Staying connected",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "You're keeping your data up to date \u2014 nice.",
+      "action": "Keep syncing your device.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null
+    },
+    {
+      "area": "fall_risk",
+      "title": "Steadiness & falls",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your steadiness looks good.",
+      "action": "Keep up strength and balance activity.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null
+    },
+    {
+      "area": "illness",
+      "title": "Coming down with something",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "No early signs of illness \u2014 breathing and heart rate look normal.",
+      "action": "Keep going as you are.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "recovery",
+      "title": "Recovery & energy",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "You're recovering well \u2014 good energy balance.",
+      "action": "Keep balancing training and rest.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.0
+    },
+    {
+      "area": "sleep",
+      "title": "Sleep rhythm",
+      "locked": false,
+      "risk_level": "green",
+      "trend": "stable",
+      "headline": "Your sleep rhythm looks steady.",
+      "action": "Keep your bedtime consistent.",
+      "citation": null,
+      "evidence": [],
+      "technical_detail": null,
+      "source_rule": null,
+      "model_score": 0.026
+    }
+  ],
+  "timing": {
+    "fetch_ms": 4.5,
+    "rules_ms": 0.1,
+    "model_ms": 10.6,
+    "total_ms": 15.1
+  }
+}

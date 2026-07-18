@@ -1,0 +1,69 @@
+{
+  "user_id": 6,
+  "calls": [
+    {
+      "call_id": 15,
+      "kind": "verify",
+      "status": "completed",
+      "summary": "The caller reported having a cold. The assistant advised rest.",
+      "clinician_summary": {
+        "situation": "Caller reports having a cold.",
+        "assessment": "Caller confirms illness, likely mild upper respiratory infection.",
+        "background": "Flagged for illness (red) and sleep (amber) prior to call.",
+        "recommendation": "Rest and monitor symptoms."
+      },
+      "transcript": "Agent: Hi Sarah, it is Darwin. Your breathing rate has been higher for two nights. How are you feeling?\nSarah: A bit run down actually, scratchy throat.\nAgent: Sorry to hear that. It may be worth resting today and drinking fluids. If you feel much worse, call 111.\nSarah: OK, will do.",
+      "started_at": null
+    },
+    {
+      "call_id": 14,
+      "kind": "verify",
+      "status": "queued",
+      "summary": null,
+      "clinician_summary": null,
+      "transcript": null,
+      "started_at": null
+    },
+    {
+      "call_id": 13,
+      "kind": "now",
+      "status": "completed",
+      "summary": null,
+      "clinician_summary": null,
+      "transcript": "Darwin: How are you feeling today?\nUser: A bit tired but okay, my cold is nearly gone now.",
+      "started_at": null
+    },
+    {
+      "call_id": 12,
+      "kind": "verify",
+      "status": "completed",
+      "summary": "Sarah reported having a cold this week with nasal congestion. Her breathing rate was elevated, but she is managing with rest and fluids. No emergency concerns.",
+      "clinician_summary": {
+        "situation": "Breathing rate elevation detected; patient reports cold symptoms.",
+        "assessment": "Likely mild upper respiratory infection; no red flags.",
+        "background": "Patient had a cold this week, feeling stuffy.",
+        "recommendation": "Continue rest and fluids; monitor breathing rate."
+      },
+      "transcript": "Agent: Hi Sarah, this is your Darwin check-in. Your breathing rate drifted up over the last two nights, so I wanted to see how you are feeling. User: Funny you should call, I have actually come down with a cold. Sore throat, runny nose. Agent: Sorry to hear that. Rest up, drink fluids, and if you get worse call NHS 111.",
+      "started_at": null
+    },
+    {
+      "call_id": 5,
+      "kind": "verify",
+      "status": "queued",
+      "summary": null,
+      "clinician_summary": null,
+      "transcript": null,
+      "started_at": null
+    },
+    {
+      "call_id": 4,
+      "kind": "verify",
+      "status": "queued",
+      "summary": null,
+      "clinician_summary": null,
+      "transcript": null,
+      "started_at": null
+    }
+  ]
+}

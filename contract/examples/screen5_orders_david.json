@@ -1,0 +1,19 @@
+{
+  "user_id": 4,
+  "orders": [
+    {
+      "order_id": 2,
+      "item": "repeat prescription",
+      "status": "confirmed",
+      "confirmation": "BX-74FRHO",
+      "created_at": "2026-07-17T21:28:49.605259+00:00"
+    },
+    {
+      "order_id": 1,
+      "item": "blood pressure test kit",
+      "status": "confirmed",
+      "confirmation": "BX-5HJU6Y",
+      "created_at": "2026-07-17T21:20:22.993153+00:00"
+    }
+  ]
+}
